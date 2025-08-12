@@ -1,0 +1,1 @@
+I cannot run the Unity Editor or produce a compiled WebGL build in this environment. This package is prepared so someone with Unity can open it and build WebGL quickly.
